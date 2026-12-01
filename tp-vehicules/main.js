@@ -1,3 +1,4 @@
+console.log("=== Gare de Lyon ===")
 // Lancer ce fichier dans le terminal : node main.js
 
 import { vehicules } from "./vehicules.js";
